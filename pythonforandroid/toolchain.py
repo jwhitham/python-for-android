@@ -1019,7 +1019,7 @@ class ToolchainCL:
 
             gradlew = sh.Command('./gradlew')
 
-            if exists('/usr/bin/dos2unix'):
+            if exists('/usr/bin/dos2unix') and False:
                 # .../dists/bdisttest_python3/gradlew
                 # .../build/bootstrap_builds/sdl2-python3/gradlew
                 # if docker on windows, gradle contains CRLF
